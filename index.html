@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Landing Page</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+/* Navbar */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:#222;
+}
+
+.logo{
+    color:white;
+    font-size:30px;
+}
+
+.menu{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.menu a:hover{
+    color:#00bfff;
+}
+
+/* Buttons */
+
+.login-btn{
+    padding:10px 20px;
+    border:none;
+    border-radius:6px;
+    background:#00bfff;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.login-btn:hover{
+    background:#0077cc;
+    transform:scale(1.08);
+}
+
+.hero{
+    height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(135deg,#00bfff,#6a5acd);
+    color:white;
+}
+
+.hero-content h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:22px;
+    margin-bottom:30px;
+}
+
+.hero-btn{
+    padding:15px 35px;
+    font-size:18px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.hero-btn:hover{
+    background:#222;
+    color:white;
+    transform:translateY(-5px);
+}
+</style>
+
+</head>
+<body>
+
+<nav class="navbar">
+    <h2 class="logo">MySite</h2>
+
+    <ul class="menu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+
+    <button class="login-btn">Login</button>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Welcome to My Website</h1>
+        <p>Create beautiful websites using HTML & CSS.</p>
+
+        <button class="hero-btn">Get Started</button>
+    </div>
+</section>
+
+</body>
+</html>
